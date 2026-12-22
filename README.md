@@ -6,10 +6,9 @@
 <!-- Typing Animation -->
 <p align="center">
   <a href="https://github.com/MuseJiyu">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00D4AA&center=true&vCenter=true&width=720&lines=Hey%2C+I'm+Zero+%F0%9F%91%8B;IT+student+from+Somaliland;Learning+Python+and+building+projects;Exploring+App learning%2C+Git+and+Linux;Learning+something+new+every+day" alt="Typing animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00D4AA&center=true&vCenter=true&width=720&lines=Hey%2C+I'm+Zero+%F0%9F%91%8B;IT+student+from+Somaliland;Learning+Python+and+building+projects;Exploring+App+learning%2C+Git+and+Linux;Learning+something+new+every+day" alt="Typing animation" />
   </a>
 </p>
-
 <p align="center">
   <img src="https://img.shields.io/badge/From-Somaliland-0A66C2?style=for-the-badge&logo=googlemaps&logoColor=white" />
   <img src="https://img.shields.io/badge/Field-Information%20Technology-6C47FF?style=for-the-badge&logo=google-scholar&logoColor=white" />
